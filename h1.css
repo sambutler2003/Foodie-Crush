@@ -1,0 +1,38 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    font-family: 'Pixelify Sans', sans-serif;
+    font-weight: 900 !important;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    margin: 3rem auto 0 auto;
+    width: 80%;
+    background-color: rgb(249, 166, 59);
+}
+
+.container img{
+    width: 500px;
+    height: 350px;
+}
+.container ol{
+    margin-right: 15px;
+}
+main{
+    font-size: 16px;
+}
+
+.box-1 {
+    height: auto;
+    width: 800px;
+    text-align: left;
+}
+a{
+    width: 300px;
+    margin-inline: 50px;
+    color: black;  
+}

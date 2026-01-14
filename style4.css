@@ -1,0 +1,54 @@
+.w-slider-nav .w-slider-dot {
+    width: 8px;
+    height: 8px;
+    background: #d8456b
+}
+
+.w-slider-nav .w-slider-dot.w-active {
+    border-radius: 12px;
+    width: 32px;
+    background: #93c759
+}
+
+.white-space-no {
+    white-space: nowrap
+}
+
+.item-title-nowrap {
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis
+}
+
+.tab-navigation-link.w--current:before {
+    content: "";
+    background-color: #d8456b;
+    width: 100%;
+    height: 4px;
+    border-radius: 8px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%
+}
+
+.tab-navigation-link.green-tab.w--current:before {
+    background-color: #93c759
+}
+
+.select-tab-list-item {
+    vertical-align: top
+}
+
+.tab-pane-fixed {
+    overflow: auto;
+    padding-bottom: 50px
+}
+
+.q-carousel-quick-nav {
+    background: none
+}
+
+.onboarding-icon-text {
+    line-height: inherit !important
+}
